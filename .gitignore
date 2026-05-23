@@ -42,3 +42,5 @@ yarn-error.log*
 # Misc
 *.pem
 .vercel
+
+.vercel

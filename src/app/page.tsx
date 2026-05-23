@@ -175,7 +175,7 @@ function SheetView() {
                   ✨ AI 생성 Generate
                 </button>
               </div>
-              <div className="flex flex-wrap gap-3">
+              <div className="flex flex-wrap gap-3 justify-center">
                 {slots.map((slot) => <UploadSlot key={slot.direction} slot={slot} />)}
               </div>
             </div>
